@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdcg"
+version = "0.1.0"
+description = "Predictive Data Center & Supply Chain Governance Framework: simulator and policies"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24"]
+license = { text = "MIT" }
+authors = [{ name = "Lindsey" }]
+
+[project.scripts]
+pdcg = "pdcg.cli:main"
+
+[tool.setuptools]
+packages = ["pdcg"]
